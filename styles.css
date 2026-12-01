@@ -183,6 +183,76 @@ footer {
   color: var(--muted);
 }
 
+.case-study {
+  max-width: 1100px;
+  padding-block: 80px 110px;
+}
+
+.case-study-header {
+  margin-bottom: 70px;
+}
+
+.case-study-header h1 {
+  margin-bottom: 24px;
+  font-size: clamp(3.5rem, 8vw, 7rem);
+}
+
+.case-study-summary {
+  color: var(--muted);
+  font-size: 1.25rem;
+}
+
+.case-study-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 70px;
+  padding-block: 24px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.case-study-meta p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.case-study-meta strong {
+  display: block;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.case-study-section {
+  margin-bottom: 64px;
+}
+
+.case-study-section h2 {
+  margin-bottom: 18px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.case-study-section p {
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.case-study-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 64px;
+  border: 1px solid var(--line);
+}
+
+.back-link {
+  display: inline-block;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
 @media (max-width: 800px) {
   .shell {
     width: min(100% - 32px, 1100px);
@@ -219,5 +289,9 @@ footer {
     align-items: flex-start;
     flex-direction: column;
     justify-content: center;
+  }
+
+  .case-study-meta {
+    grid-template-columns: 1fr;
   }
 }
