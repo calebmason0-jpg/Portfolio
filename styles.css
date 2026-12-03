@@ -268,6 +268,36 @@ footer {
   font-size: 1.08rem;
 }
 
+.case-study-process-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.case-study-figure {
+  margin: 0;
+}
+
+.case-study-figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+  border: 1px solid var(--line);
+}
+
+.case-study-figure figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.case-study-solution-image {
+  margin-top: 32px;
+}
+
 .case-study-image {
   display: block;
   width: 100%;
@@ -331,6 +361,10 @@ footer {
   }
 
   .case-study-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .case-study-process-images {
     grid-template-columns: 1fr;
   }
 }
